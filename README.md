@@ -39,19 +39,90 @@ status:      always_online
 <!-- ═══════════════════════════════  ARSENAL  ═══════════════════════════════ -->
 <img src="./assets/section-arsenal.svg" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali-000000?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neovim-000000?style=for-the-badge&logo=neovim&logoColor=white" />
+<p align="center"><code>// OPERATING SYSTEMS</code><br/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Parrot%20OS-000000?style=for-the-badge&logo=parrotsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/BlackArch-000000?style=for-the-badge&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tails-000000?style=for-the-badge&logo=tails&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qubes%20OS-000000?style=for-the-badge&logo=qubesos&logoColor=white" />
+</p>
+
+<p align="center"><code>// RECON & OSINT</code><br/>
+  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Masscan-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Amass-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Subfinder-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Shodan-000000?style=for-the-badge&logo=shodan&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maltego-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/theHarvester-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// WEB EXPLOITATION</code><br/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/sqlmap-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ffuf-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gobuster-000000?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nuclei-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// EXPLOITATION & C2</code><br/>
+  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sliver-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Havoc-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cobalt%20Strike-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Empire-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// ACTIVE DIRECTORY & POST-EXPLOITATION</code><br/>
+  <img src="https://img.shields.io/badge/BloodHound-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Impacket-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NetExec-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Responder-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mimikatz-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Rubeus-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Evil--WinRM-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// CRACKING</code><br/>
+  <img src="https://img.shields.io/badge/Hashcat-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/John%20the%20Ripper-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hydra-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// REVERSE ENGINEERING</code><br/>
+  <img src="https://img.shields.io/badge/Ghidra-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IDA%20Pro-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/radare2-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/x64dbg-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GDB-000000?style=for-the-badge&logo=gnu&logoColor=white" />
+</p>
+
+<p align="center"><code>// NETWORK & WIRELESS</code><br/>
   <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Aircrack--ng-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bettercap-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Proxychains-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tor-000000?style=for-the-badge&logo=torproject&logoColor=white" />
+  <img src="https://img.shields.io/badge/WireGuard-000000?style=for-the-badge&logo=wireguard&logoColor=white" />
+</p>
+
+<p align="center"><code>// LANGUAGES</code><br/>
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nim-000000?style=for-the-badge&logo=nim&logoColor=white" />
+  <img src="https://img.shields.io/badge/Assembly-000000?style=for-the-badge" />
+</p>
+
+<p align="center"><code>// TRAINING GROUNDS</code><br/>
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-000000?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/PortSwigger%20Academy-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VulnHub-000000?style=for-the-badge" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
