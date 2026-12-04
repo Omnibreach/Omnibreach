@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
+<style>
+  text { font-family: 'Courier New',Courier,'Liberation Mono',monospace; font-size: 20px; white-space: pre; }
+  .p { fill: #8a8a8a; } .c { fill: #fff; font-weight: 700; } .m { fill: #6a6a6a; font-size: 14px; }
+  .cv { animation: cv 9.0s infinite; }
+  @keyframes cv { 0%,6.667% { transform: translateX(0); animation-timing-function: steps(11,end); } 17.667%,100% { transform: translateX(138.0px); } }
+  .cur { animation: cur 9.0s infinite steps(1,end); }
+  @keyframes cur { 0%,17.667% { opacity: 0; }
+    17.778%,23.222%,34.333%,45.444%,56.556%,67.667%,78.778% { opacity: 1; }
+    28.778%,39.889%,51.000%,62.111%,73.222%,84.333%,100% { opacity: 0; } }
+  .cm { animation: cm 9.0s infinite steps(1,end); }
+  @keyframes cm { 0%,21.000% { opacity: 0; } 21.111%,100% { opacity: 1; } }
+  .ln { stroke-dasharray: 1000; animation: ln 9.0s infinite; }
+  @keyframes ln { 0% { stroke-dashoffset: 1000; } 20%,100% { stroke-dashoffset: 0; } }
+</style>
+<rect width="1000" height="56" fill="#000"/>
+<text x="6" y="30" class="p">root@omnibreach:~# </text>
+<text x="234.0" y="30" class="c">htop --live</text>
+<rect class="cv" x="233.0" y="10" width="138.0" height="28" fill="#000"/>
+<rect class="cur" x="370.0" y="13" width="11" height="22" fill="#fff"/>
+<text x="994" y="30" class="m cm" text-anchor="end"># system status</text>
+<line class="ln" x1="0" y1="50" x2="1000" y2="50" stroke="#fff" stroke-opacity=".35"/>
+</svg>

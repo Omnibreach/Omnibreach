@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1" fill="#fff" opacity=".04"/></pattern><clipPath id="inner"><rect x="3" y="37" width="994" height="330"/></clipPath></defs>
+<style>
+  text { font-family: 'Courier New',Courier,'Liberation Mono',monospace; font-size: 16px; white-space: pre; }
+  .p { fill: #8a8a8a; }
+  .c { fill: #fff; font-weight: 700; }
+  .o { fill: #c8c8c8; }
+  .f { fill: #fff; font-weight: 700; }
+  .bar { font-size: 13px; fill: #9a9a9a; }
+  .blink { animation: blink 1s steps(1,end) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .scr { animation: scr 24.0s linear infinite; }
+  @keyframes scr { 0%,95% { opacity: 1; } 98%,100% { opacity: 0; } }
+  .flash { animation: flash 24.0s linear infinite; }
+  @keyframes ap0 { 0%,2.083% { opacity:0 } 2.125%,100% { opacity:1 } }
+  .ap0 { animation: ap0 24.0s steps(1,end) infinite; }
+  @keyframes cv0 { 0%,3.333% { transform:translateX(0); animation-timing-function:steps(6,end); } 5.208%,100% { transform:translateX(63.6px); } }
+  .cv0 { animation: cv0 24.0s infinite; }
+  @keyframes ap1 { 0%,7.292% { opacity:0 } 7.333%,100% { opacity:1 } }
+  .ap1 { animation: ap1 24.0s steps(1,end) infinite; }
+  @keyframes ap2 { 0%,7.083% { opacity:0 } 7.125%,100% { opacity:1 } }
+  .ap2 { animation: ap2 24.0s steps(1,end) infinite; }
+  @keyframes cv2 { 0%,8.333% { transform:translateX(0); animation-timing-function:steps(13,end); } 12.396%,100% { transform:translateX(130.8px); } }
+  .cv2 { animation: cv2 24.0s infinite; }
+  @keyframes ap3 { 0%,14.479% { opacity:0 } 14.521%,100% { opacity:1 } }
+  .ap3 { animation: ap3 24.0s steps(1,end) infinite; }
+  @keyframes ap4 { 0%,15.521% { opacity:0 } 15.562%,100% { opacity:1 } }
+  .ap4 { animation: ap4 24.0s steps(1,end) infinite; }
+  @keyframes ap5 { 0%,15.313% { opacity:0 } 15.354%,100% { opacity:1 } }
+  .ap5 { animation: ap5 24.0s steps(1,end) infinite; }
+  @keyframes cv5 { 0%,16.562% { transform:translateX(0); animation-timing-function:steps(12,end); } 20.312%,100% { transform:translateX(121.2px); } }
+  .cv5 { animation: cv5 24.0s infinite; }
+  @keyframes ap6 { 0%,22.396% { opacity:0 } 22.438%,100% { opacity:1 } }
+  .ap6 { animation: ap6 24.0s steps(1,end) infinite; }
+  @keyframes ap7 { 0%,22.188% { opacity:0 } 22.229%,100% { opacity:1 } }
+  .ap7 { animation: ap7 24.0s steps(1,end) infinite; }
+  @keyframes cv7 { 0%,23.438% { transform:translateX(0); animation-timing-function:steps(43,end); } 36.875%,100% { transform:translateX(418.8px); } }
+  .cv7 { animation: cv7 24.0s infinite; }
+  @keyframes n8_0 { 0%,38.958% { opacity:0 } 39.000%,40.292% { opacity:1 } 40.333%,100% { opacity:0 } }
+  .n8_0 { animation: n8_0 24.0s steps(1,end) infinite; }
+  @keyframes n8_1 { 0%,40.292% { opacity:0 } 40.333%,41.625% { opacity:1 } 41.667%,100% { opacity:0 } }
+  .n8_1 { animation: n8_1 24.0s steps(1,end) infinite; }
+  @keyframes n8_2 { 0%,41.625% { opacity:0 } 41.667%,42.958% { opacity:1 } 43.000%,100% { opacity:0 } }
+  .n8_2 { animation: n8_2 24.0s steps(1,end) infinite; }
+  @keyframes n8_3 { 0%,42.958% { opacity:0 } 43.000%,44.292% { opacity:1 } 44.333%,100% { opacity:0 } }
+  .n8_3 { animation: n8_3 24.0s steps(1,end) infinite; }
+  @keyframes n8_4 { 0%,44.292% { opacity:0 } 44.333%,45.625% { opacity:1 } 45.667%,100% { opacity:0 } }
+  .n8_4 { animation: n8_4 24.0s steps(1,end) infinite; }
+  @keyframes n8_5 { 0%,45.625% { opacity:0 } 45.667%,46.958% { opacity:1 } 47.000%,100% { opacity:0 } }
+  .n8_5 { animation: n8_5 24.0s steps(1,end) infinite; }
+  @keyframes n8_6 { 0%,46.958% { opacity:0 } 47.000%,48.292% { opacity:1 } 48.333%,100% { opacity:0 } }
+  .n8_6 { animation: n8_6 24.0s steps(1,end) infinite; }
+  @keyframes n8_7 { 0%,48.292% { opacity:0 } 48.333%,49.625% { opacity:1 } 49.667%,100% { opacity:0 } }
+  .n8_7 { animation: n8_7 24.0s steps(1,end) infinite; }
+  @keyframes n8_8 { 0%,49.625% { opacity:0 } 49.667%,50.958% { opacity:1 } 51.000%,100% { opacity:0 } }
+  .n8_8 { animation: n8_8 24.0s steps(1,end) infinite; }
+  @keyframes n8_9 { 0%,50.958% { opacity:0 } 51.000%,52.292% { opacity:1 } 52.333%,100% { opacity:0 } }
+  .n8_9 { animation: n8_9 24.0s steps(1,end) infinite; }
+  @keyframes n8_10 { 0%,52.292% { opacity:0 } 52.333%,100.000% { opacity:1 } 100.000%,100% { opacity:1 } }
+  .n8_10 { animation: n8_10 24.0s steps(1,end) infinite; }
+  @keyframes ap8 { 0%,38.958% { opacity:0 } 39.000%,100% { opacity:1 } }
+  .ap8 { animation: ap8 24.0s steps(1,end) infinite; }
+  @keyframes fill8 { 0%,38.958% { transform:scaleX(0) } 52.292%,100% { transform:scaleX(1) } }
+  .fill8 { transform-origin:52.2px 294px; animation: fill8 24.0s infinite; animation-timing-function: steps(28,end); }
+  @keyframes ap9 { 0%,53.958% { opacity:0 } 54.000%,100% { opacity:1 } }
+  .ap9 { animation: ap9 24.0s steps(1,end) infinite; }
+  @keyframes flash { 0%,53.958% { opacity:0 } 54.167% { opacity:.35 } 56.458%,100% { opacity:0 } }
+</style>
+<rect x="1" y="1" width="998" height="368" rx="10" fill="#050505" stroke="#fff" stroke-opacity=".5"/>
+<path d="M1 36 H999" stroke="#fff" stroke-opacity=".25"/>
+<circle cx="24" cy="19" r="6" fill="#fff"/><circle cx="44" cy="19" r="6" fill="#888"/><circle cx="64" cy="19" r="6" fill="none" stroke="#888"/>
+<text x="500.0" y="24" class="bar" text-anchor="middle">omnibreach@kernel: ~ — ssh — 120x42</text>
+<g class="scr" clip-path="url(#inner)">
+<g class="ap0"><text x="30" y="78" class="p">root@omnibreach:~# </text><text x="212.4" y="78" class="c">whoami</text><rect class="cv0" x="211.4" y="61" width="63.599999999999994" height="23" fill="#050505"/></g>
+<text x="30" y="105" class="o ap1">omnibreach</text>
+<g class="ap2"><text x="30" y="132" class="p">root@omnibreach:~# </text><text x="212.4" y="132" class="c">cat about.txt</text><rect class="cv2" x="211.4" y="115" width="130.8" height="23" fill="#050505"/></g>
+<text x="30" y="159" class="o ap3">Developer // Builder // Breaker of limits.</text>
+<text x="30" y="186" class="o ap4">I take systems apart to understand how they really work.</text>
+<g class="ap5"><text x="30" y="213" class="p">root@omnibreach:~# </text><text x="212.4" y="213" class="c">ls ./arsenal</text><rect class="cv5" x="211.4" y="196" width="121.19999999999999" height="23" fill="#050505"/></g>
+<text x="30" y="240" class="o ap6">python/  javascript/  linux/  networking/  security/  git/</text>
+<g class="ap7"><text x="30" y="267" class="p">root@omnibreach:~# </text><text x="212.4" y="267" class="c">./breach --target=everything --mode=stealth</text><rect class="cv7" x="211.4" y="250" width="418.8" height="23" fill="#050505"/></g>
+<g class="ap8"><text x="30" y="294" class="o">[</text><rect x="49.2" y="281" width="560" height="14" fill="none" stroke="#fff" stroke-opacity=".4"/><rect class="fill8" x="52.2" y="284" width="554" height="8" fill="#fff"/><text x="617.2" y="294" class="o">]</text><text x="639.2" y="294" class="o n8_0">  0%</text><text x="639.2" y="294" class="o n8_1"> 10%</text><text x="639.2" y="294" class="o n8_2"> 20%</text><text x="639.2" y="294" class="o n8_3"> 30%</text><text x="639.2" y="294" class="o n8_4"> 40%</text><text x="639.2" y="294" class="o n8_5"> 50%</text><text x="639.2" y="294" class="o n8_6"> 60%</text><text x="639.2" y="294" class="o n8_7"> 70%</text><text x="639.2" y="294" class="o n8_8"> 80%</text><text x="639.2" y="294" class="o n8_9"> 90%</text><text x="639.2" y="294" class="o n8_10">100%</text></g>
+<g class="ap9"><text x="30" y="321" class="f">&gt;&gt; ACCESS GRANTED. Welcome to the system.</text><rect class="blink" x="429.59999999999997" y="306" width="10" height="19" fill="#fff"/></g>
+</g>
+<rect class="flash" x="1" y="37" width="998" height="332" fill="#fff" opacity="0"/>
+<rect x="1" y="37" width="998" height="332" fill="url(#scan)"/>
+</svg>

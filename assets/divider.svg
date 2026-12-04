@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>
+  .s { animation: s 3s linear infinite; } @keyframes s { from { transform: translateX(-220px); } to { transform: translateX(1000px); } }
+  .d { animation: d 1.2s steps(1,end) infinite; } @keyframes d { 50% { opacity: .15; } }
+</style>
+<line x1="0" y1="12" x2="1000" y2="12" stroke="#fff" stroke-opacity=".25" stroke-dasharray="2 6"/>
+<rect class="s" x="0" y="11" width="220" height="2" fill="url(#g)"/>
+<rect class="d" x="0" y="8" width="8" height="8" fill="#fff"/>
+<rect class="d" x="992" y="8" width="8" height="8" fill="#fff" style="animation-delay:.6s"/>
+</svg>

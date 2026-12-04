@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
+<style>
+  text { font-family: 'Courier New',Courier,'Liberation Mono',monospace; font-size: 20px; white-space: pre; }
+  .p { fill: #8a8a8a; } .c { fill: #fff; font-weight: 700; } .m { fill: #6a6a6a; font-size: 14px; }
+  .cv { animation: cv 9.0s infinite; }
+  @keyframes cv { 0%,6.667% { transform: translateX(0); animation-timing-function: steps(18,end); } 24.667%,100% { transform: translateX(222.0px); } }
+  .cur { animation: cur 9.0s infinite steps(1,end); }
+  @keyframes cur { 0%,24.667% { opacity: 0; }
+    24.778%,30.222%,41.333%,52.444%,63.556%,74.667%,85.778% { opacity: 1; }
+    35.778%,46.889%,58.000%,69.111%,80.222%,91.333%,100% { opacity: 0; } }
+  .cm { animation: cm 9.0s infinite steps(1,end); }
+  @keyframes cm { 0%,28.000% { opacity: 0; } 28.111%,100% { opacity: 1; } }
+  .ln { stroke-dasharray: 1000; animation: ln 9.0s infinite; }
+  @keyframes ln { 0% { stroke-dashoffset: 1000; } 20%,100% { stroke-dashoffset: 0; } }
+</style>
+<rect width="1000" height="56" fill="#000"/>
+<text x="6" y="30" class="p">root@omnibreach:~# </text>
+<text x="234.0" y="30" class="c">./whoami --verbose</text>
+<rect class="cv" x="233.0" y="10" width="222.0" height="28" fill="#000"/>
+<rect class="cur" x="454.0" y="13" width="11" height="22" fill="#fff"/>
+<text x="994" y="30" class="m cm" text-anchor="end"># identity scan</text>
+<line class="ln" x1="0" y1="50" x2="1000" y2="50" stroke="#fff" stroke-opacity=".35"/>
+</svg>
